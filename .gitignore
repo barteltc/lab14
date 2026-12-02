@@ -1,0 +1,17 @@
+# Compiled programs
+/Client
+/Server
+/client
+/server
+*.o
+*.out
+*.exe
+
+# Generated account data and transaction logs
+/accounts.txt
+/accounts.txt.tmp
+/transactions.log
+
+# Editor backup files
+*~
+*.swp
